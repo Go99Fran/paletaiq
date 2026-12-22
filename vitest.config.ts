@@ -9,5 +9,6 @@ export default defineConfig({
   },
   test: {
     include: ["src/**/*.test.ts"],
+    maxWorkers: "25%", // no colgar la PC
   },
 });
